@@ -1,0 +1,60 @@
+{
+  "updatedAt": "2026-12-18T00:00:00.000Z",
+  "source": "fallback",
+  "posts": [
+    {
+      "id": "local-ponto-memoria",
+      "permalink": "https://www.instagram.com/cidadedacultura_/",
+      "image": "assets/images/ponto-memoria.jpg",
+      "alt": "Cidade da Cultura — Ponto de Memória",
+      "caption": "Ponto de Memória",
+      "mediaType": "IMAGE",
+      "timestamp": null
+    },
+    {
+      "id": "local-gastronomia",
+      "permalink": "https://www.instagram.com/cidadedacultura_/",
+      "image": "assets/images/gastronomia.jpg",
+      "alt": "Gastronomia regional na Cidade da Cultura",
+      "caption": "Sabores da Caatinga",
+      "mediaType": "IMAGE",
+      "timestamp": null
+    },
+    {
+      "id": "local-programacao",
+      "permalink": "https://www.instagram.com/cidadedacultura_/",
+      "image": "assets/images/programacao.jpg",
+      "alt": "Música nordestina e acordeão",
+      "caption": "Programação musical",
+      "mediaType": "IMAGE",
+      "timestamp": null
+    },
+    {
+      "id": "local-evento-1",
+      "permalink": "https://www.instagram.com/cidadedacultura_/",
+      "image": "assets/images/evento-1.jpg",
+      "alt": "Apresentação musical",
+      "caption": "Música ao vivo",
+      "mediaType": "IMAGE",
+      "timestamp": null
+    },
+    {
+      "id": "local-evento-2",
+      "permalink": "https://www.instagram.com/cidadedacultura_/",
+      "image": "assets/images/evento-2.jpg",
+      "alt": "Instrumentos e música de raiz",
+      "caption": "Cultura nordestina",
+      "mediaType": "IMAGE",
+      "timestamp": null
+    },
+    {
+      "id": "local-evento-3",
+      "permalink": "https://www.instagram.com/cidadedacultura_/",
+      "image": "assets/images/evento-3.jpg",
+      "alt": "Manifestação cultural",
+      "caption": "Nossos encontros",
+      "mediaType": "IMAGE",
+      "timestamp": null
+    }
+  ]
+}

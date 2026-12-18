@@ -1,0 +1,33 @@
+name: Sync Instagram feed
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch posts and update JSON
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_FEED_LIMIT: ${{ vars.INSTAGRAM_FEED_LIMIT || '12' }}
+        run: node scripts/sync-instagram.mjs
+
+      - name: Commit feed if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/instagram.json
+          if git diff --staged --quiet; then
+            echo "Nenhuma alteração no feed."
+            exit 0
+          fi
+          git commit -m "chore: atualizar feed do Instagram"
+          git push
